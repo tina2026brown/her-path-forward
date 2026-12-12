@@ -25,5 +25,7 @@ JavaScript (vanilla). DOM manipulation and event listeners for the live meeting 
 Google Maps Embed. The interactive location map.
 
 How It Works
-Meeting search. An input event listener reads the search text, compares it to the text of each meeting card, and shows or hides each card to match. It counts the matches so it can show a "No meetings found" message when there are none.
-Encouragement button. A click event listener uses Math.random() to pick a message from an array and puts it on the page with textContent.
+Meeting search. 
+An input event listener reads the search text, compares it to the text of each meeting card, and shows or hides each card to match. It counts the matches so it can show a "No meetings found" message when there are none.
+Encouragement button.
+A click event listener uses Math.random() to pick a message from an array and puts it on the page with textContent.
